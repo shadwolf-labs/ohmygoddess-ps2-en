@@ -75,6 +75,8 @@ Finished
   (77 MB) + README.txt. Checked twice: our decoder AND Delta Patcher 3.1.6 turn the Redump image into a disc
   identical to test_j.iso (MD5 5e274d0d...). README.md with 8 screenshots (screenshots/), .gitignore.
 - Git repository created locally and committed as shadwolf-labs. NOT pushed, no GitHub release made.
+- README "Building from source" proven: a fresh clone + the Redump image, following the 5 steps, builds a
+  test_j.iso identical to ours (MD5 5e274d0d...).
 Learned
 - PCSX2 sometimes faults on a hardware timer read right after loading a save state (pc 0x1E6A28 addr
   0x10001010): an emulator artifact - the same maps pass on a retry.
