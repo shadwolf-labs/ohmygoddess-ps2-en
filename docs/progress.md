@@ -88,5 +88,11 @@ Next (needs you)
 - Your quick review, then say "release": I push to GitHub and make the v1.0 release with the patch.
 - Optional: the 3D-shoe-over-subtitle note (Known limitations in README) - say if you want it gone.
 
+## 2026-12-20 - v1.0 RELEASED
+- The user reviewed the game in PCSX2 ("It looks great!"), kept the shoe-over-subtitle note, and said release.
+- Pushed to https://github.com/shadwolf-labs/ohmygoddess-ps2-en (main) and published release v1.0 with
+  Aa.Megami-sama.English.v1.0.xdelta (77,089,342 bytes, SHA-256 8ffd5a96...) + README.txt; upload checked.
+- Next: reports from players (Issues); a real-PS2 test by the user if possible; Limited Edition patch if found.
+
 ## For the user (nothing blocking)
 - Limited Edition SLPS-25742 image, if found: a second patch is possible later.
