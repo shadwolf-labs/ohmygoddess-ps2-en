@@ -1,0 +1,19 @@
+# Game data and anything extracted from it: never in git
+*.iso
+*.ISO
+*.bin
+*.BIN
+*.cue
+*.xdelta
+work/
+captures/
+out/
+test_*/
+release/
+script/*.xlsx
+# other projects' data kept for reference
+tools/from_ps1/fonts/*.json
+# Python / misc
+__pycache__/
+*.pyc
+*_files/

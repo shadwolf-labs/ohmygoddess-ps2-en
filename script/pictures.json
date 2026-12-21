@@ -1,0 +1,1202 @@
+{
+ "_notes": "boxes [x0, y0, x1, y1, English, style?] in sheet pixels; tools/pics.py. SYSW02T: menu words in 128x24 cells",
+ "SYSW02T": {
+  "style": "label",
+  "_rects": "from the layouts OPTIONL/TITLEL/SEL_STGL/COSTUMEL/EX_SELL (sheet = SYSW02T)",
+  "boxes": [
+   [
+    1,
+    1,
+    127,
+    23,
+    "Save",
+    "",
+    "c"
+   ],
+   [
+    1,
+    25,
+    127,
+    47,
+    "Back to Title",
+    "",
+    "c"
+   ],
+   [
+    1,
+    49,
+    127,
+    71,
+    "Config",
+    "",
+    "c"
+   ],
+   [
+    1,
+    73,
+    127,
+    95,
+    "Costume",
+    "",
+    "c"
+   ],
+   [
+    1,
+    97,
+    127,
+    119,
+    "Encyclopedia",
+    "",
+    "c"
+   ],
+   [
+    129,
+    1,
+    255,
+    23,
+    "New Game",
+    "",
+    "c"
+   ],
+   [
+    129,
+    25,
+    255,
+    47,
+    "Continue",
+    "",
+    "c"
+   ],
+   [
+    129,
+    49,
+    255,
+    71,
+    "Config",
+    "",
+    "c"
+   ],
+   [
+    129,
+    73,
+    255,
+    95,
+    "Encyclopedia",
+    "",
+    "c"
+   ],
+   [
+    129,
+    97,
+    255,
+    119,
+    "Characters",
+    "",
+    "c"
+   ],
+   [
+    257,
+    1,
+    383,
+    23,
+    "Machines",
+    "",
+    "c"
+   ],
+   [
+    257,
+    25,
+    383,
+    47,
+    "Memories",
+    "",
+    "c"
+   ],
+   [
+    457,
+    49,
+    511,
+    71,
+    "Casual",
+    "",
+    "c"
+   ],
+   [
+    457,
+    73,
+    511,
+    95,
+    "Goddess",
+    "",
+    "c"
+   ],
+   [
+    457,
+    145,
+    511,
+    167,
+    "Swimsuit",
+    "",
+    "c"
+   ],
+   [
+    257,
+    73,
+    383,
+    95,
+    "Voice Frequency:",
+    "",
+    "c"
+   ],
+   [
+    385,
+    73,
+    431,
+    95,
+    "Back",
+    "",
+    "c"
+   ],
+   [
+    257,
+    97,
+    407,
+    119,
+    "Voice Priority",
+    "",
+    "c"
+   ],
+   [
+    409,
+    97,
+    511,
+    119,
+    "Priority:",
+    "",
+    "c"
+   ],
+   [
+    1,
+    121,
+    87,
+    143,
+    "Sound",
+    "",
+    "l"
+   ],
+   [
+    1,
+    145,
+    151,
+    167,
+    "Event Voices",
+    "",
+    "l"
+   ],
+   [
+    1,
+    169,
+    151,
+    191,
+    "Banter Voices",
+    "",
+    "l"
+   ],
+   [
+    1,
+    193,
+    151,
+    215,
+    "Invert Camera",
+    "",
+    "l"
+   ],
+   [
+    1,
+    217,
+    135,
+    239,
+    "Reset Defaults",
+    "",
+    "l"
+   ],
+   [
+    153,
+    145,
+    231,
+    167,
+    "Stereo",
+    "",
+    "l"
+   ],
+   [
+    153,
+    169,
+    231,
+    191,
+    "Mono",
+    "",
+    "l"
+   ],
+   [
+    153,
+    193,
+    215,
+    215,
+    "Off",
+    "",
+    "l"
+   ],
+   [
+    153,
+    217,
+    191,
+    239,
+    "On",
+    "",
+    "l"
+   ],
+   [
+    297,
+    137,
+    439,
+    175,
+    "Characters",
+    "title",
+    "c"
+   ],
+   [
+    297,
+    177,
+    439,
+    215,
+    "Machines",
+    "title",
+    "c"
+   ],
+   [
+    297,
+    217,
+    439,
+    255,
+    "Memories",
+    "title",
+    "c"
+   ]
+  ]
+ },
+ "SYSW00T": {
+  "style": "plain",
+  "_rects": "PAUSEL sheet 2; [Title][back to] and [Game][back to] share the suffix piece -> whole words in the first piece",
+  "boxes": [
+   [
+    193,
+    65,
+    255,
+    87,
+    "Retry",
+    "",
+    "c"
+   ],
+   [
+    193,
+    89,
+    255,
+    111,
+    "To Title",
+    "",
+    "c"
+   ],
+   [
+    193,
+    113,
+    239,
+    135,
+    "Map",
+    "",
+    "c"
+   ],
+   [
+    193,
+    137,
+    239,
+    159,
+    "Notes",
+    "",
+    "c"
+   ],
+   [
+    193,
+    161,
+    243,
+    183,
+    "Resume",
+    "",
+    "c"
+   ],
+   [
+    193,
+    185,
+    245,
+    207,
+    "",
+    "",
+    "c"
+   ],
+   [
+    57,
+    233,
+    135,
+    255,
+    "Config",
+    "",
+    "c"
+   ],
+   [
+    137,
+    233,
+    255,
+    255,
+    "View",
+    "",
+    "l"
+   ]
+  ]
+ },
+ "SYSW01T": {
+  "style": "header",
+  "texture": [
+   212,
+   108,
+   314,
+   186
+  ],
+  "_rects": "SEL_STGL sheet 3, DATAL/SEL_AREAL/COSTUMEL",
+  "boxes": [
+   [
+    0,
+    64,
+    144,
+    104,
+    "Stage Select",
+    "",
+    "l",
+    [
+     137,
+     144
+    ]
+   ],
+   [
+    144,
+    64,
+    224,
+    104,
+    "Save",
+    "",
+    "c",
+    [
+     212,
+     224
+    ]
+   ],
+   [
+    224,
+    64,
+    304,
+    104,
+    "Load",
+    "",
+    "c",
+    [
+     292,
+     304
+    ]
+   ],
+   [
+    0,
+    104,
+    200,
+    144,
+    "Select Realm",
+    "",
+    "l",
+    [
+     194,
+     200
+    ]
+   ],
+   [
+    0,
+    144,
+    184,
+    184,
+    "Change Costume",
+    "",
+    "l",
+    [
+     179,
+     184
+    ]
+   ]
+  ],
+  "thresh": 16,
+  "vpad": 9,
+  "dy": -3
+ },
+ "SYS00T": {
+  "style": "legend",
+  "vpad": 1,
+  "_rects": "map legend pieces, placed by the program: English kept inside each Japanese piece's ink",
+  "boxes": [
+   [
+    27,
+    48,
+    75,
+    68,
+    "Machine",
+    "",
+    "l"
+   ],
+   [
+    83,
+    48,
+    130,
+    68,
+    "(Moves)",
+    "",
+    "l"
+   ],
+   [
+    139,
+    48,
+    187,
+    68,
+    "(Fixed)",
+    "",
+    "l"
+   ],
+   [
+    26,
+    68,
+    94,
+    88,
+    "You Are Here",
+    "",
+    "l"
+   ],
+   [
+    98,
+    68,
+    151,
+    88,
+    "Gauge",
+    "",
+    "l"
+   ],
+   [
+    26,
+    89,
+    77,
+    109,
+    "Gadget",
+    "",
+    "l"
+   ],
+   [
+    84,
+    89,
+    149,
+    109,
+    "(Obstacle)",
+    "",
+    "l"
+   ],
+   [
+    27,
+    109,
+    121,
+    129,
+    "Legend:",
+    "",
+    "l"
+   ],
+   [
+    124,
+    109,
+    187,
+    129,
+    "(Other)",
+    "",
+    "l"
+   ],
+   [
+    28,
+    129,
+    139,
+    149,
+    "Retry Gate",
+    "",
+    "l"
+   ]
+  ],
+  "size": 16,
+  "local": true,
+  "only": [
+   64,
+   65,
+   67,
+   79
+  ]
+ },
+ "SYSW04T": {
+  "style": "header",
+  "texture": [
+   140,
+   80,
+   250,
+   112
+  ],
+  "vpad": 7,
+  "_rects": "Config screen header strip (256x48)",
+  "boxes": [
+   [
+    14,
+    76,
+    256,
+    116,
+    "Config",
+    "",
+    "l",
+    [
+     150,
+     250
+    ]
+   ]
+  ]
+ },
+ "TITLET": {
+  "style": "copyright",
+  "inpaint": true,
+  "vpad": 0,
+  "_notes": "copyright line 1 translated; our credit right of line 2 (user, 2026-12-20)",
+  "boxes": [
+   [
+    126,
+    384,
+    580,
+    406,
+    "© Kosuke Fujishima / Kodansha / \"Goddess Relief Office\" Branch",
+    "",
+    "l"
+   ],
+   [
+    394,
+    414,
+    608,
+    434,
+    "Translation by shadwolf-labs",
+    "",
+    "r"
+   ]
+  ],
+  "size": 20,
+  "grow": 3
+ },
+ "STGFONTT": {
+  "style": "banner",
+  "vpad": 1,
+  "_notes": "stage-clear banner; 'congurat ulations' and 'AH! MY GODDESS' kept",
+  "boxes": [
+   [
+    158,
+    36,
+    434,
+    84,
+    "STAGE CLEAR"
+   ]
+  ]
+ },
+ "MLG0002T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Guiding Path"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0003T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Guiding Path"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0004T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Guiding Path"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0100T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Present Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0101T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Present Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0102T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Present Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0110T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Present Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0200T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Past Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0201T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Past Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0202T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Past Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0210T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Past Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0300T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Future Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0301T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Future Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0302T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Future Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0310T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Future Realm"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0400T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Island of Chaos"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0401T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Island of Chaos"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0402T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Island of Chaos"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLG0410T": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "stage banner: realm name + Stage (numeral and arrow kept)",
+  "boxes": [
+   [
+    106,
+    99,
+    246,
+    135,
+    "Island of Chaos"
+   ],
+   [
+    252,
+    99,
+    412,
+    151,
+    "Stage",
+    "",
+    "r"
+   ]
+  ]
+ },
+ "MLGAR00T": {
+  "style": "banner2",
+  "vpad": 2,
+  "_notes": "realm banner",
+  "boxes": [
+   [
+    176,
+    62,
+    474,
+    131,
+    "Guiding Path"
+   ]
+  ]
+ },
+ "MLGAR01T": {
+  "style": "banner2",
+  "vpad": 2,
+  "_notes": "realm banner",
+  "boxes": [
+   [
+    176,
+    62,
+    474,
+    131,
+    "Present Realm"
+   ]
+  ]
+ },
+ "MLGAR02T": {
+  "style": "banner2",
+  "vpad": 2,
+  "_notes": "realm banner",
+  "boxes": [
+   [
+    176,
+    62,
+    474,
+    131,
+    "Past Realm"
+   ]
+  ]
+ },
+ "MLGAR03T": {
+  "style": "banner2",
+  "vpad": 2,
+  "_notes": "realm banner",
+  "boxes": [
+   [
+    176,
+    62,
+    474,
+    131,
+    "Future Realm"
+   ]
+  ]
+ },
+ "MLGAR04T": {
+  "style": "banner2",
+  "vpad": 2,
+  "_notes": "realm banner",
+  "boxes": [
+   [
+    176,
+    62,
+    474,
+    131,
+    "Island of Chaos"
+   ]
+  ]
+ },
+ "MLG0411T": {
+  "style": "banner2",
+  "vpad": 2,
+  "_notes": "final chapter banner",
+  "boxes": [
+   [
+    176,
+    62,
+    474,
+    131,
+    "The Feast's End"
+   ]
+  ]
+ },
+ "MLG0415T": {
+  "style": "stone",
+  "vpad": 0,
+  "_notes": "Island of Chaos, grey",
+  "boxes": [
+   [
+    98,
+    82,
+    414,
+    174,
+    "Island\nof Chaos"
+   ]
+  ]
+ },
+ "IMG002AT": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "realm select picture caption",
+  "boxes": [
+   [
+    10,
+    212,
+    200,
+    250,
+    "Present Realm",
+    "",
+    "l"
+   ]
+  ]
+ },
+ "IMG002BT": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "realm select picture caption",
+  "boxes": [
+   [
+    10,
+    212,
+    200,
+    250,
+    "Past Realm",
+    "",
+    "l"
+   ]
+  ]
+ },
+ "IMG002CT": {
+  "style": "banner2",
+  "vpad": 1,
+  "_notes": "realm select picture caption",
+  "boxes": [
+   [
+    10,
+    212,
+    200,
+    250,
+    "Future Realm",
+    "",
+    "l"
+   ]
+  ]
+ }
+}
