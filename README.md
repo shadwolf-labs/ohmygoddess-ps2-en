@@ -6,7 +6,7 @@ with the *Ah! My Goddess* cast. Keiichi, Belldandy, Urd and Skuld are drawn to a
 has gone wrong. They travel the Guiding Path through its realms, using machines and goddess magic to solve
 puzzles, while Hild and Mara scheme in the background.
 
-**Current version: 1.0.** Download it from [Releases](../../releases/latest).
+**Current version: 1.0** (20 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
 
@@ -105,4 +105,4 @@ This is an unofficial fan project, not affiliated with the rights holders. Pleas
 
 ## Version history
 
-- **1.0**: first release.
+- **1.0** (2026-12-20): first release.
