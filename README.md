@@ -6,6 +6,8 @@ with the *Ah! My Goddess* cast. Keiichi, Belldandy, Urd and Skuld are drawn to a
 has gone wrong. They travel the Guiding Path through its realms, using machines and goddess magic to solve
 puzzles, while Hild and Mara scheme in the background.
 
+**Also known as:** Oh My Goddess!, Aa! Megami-sama. **Platform:** PlayStation 2 (PS2).
+
 **Current version: 1.0** (20 December 2026). Download it from [Releases](../../releases/latest).
 
 ## Screenshots
