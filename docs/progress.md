@@ -96,3 +96,11 @@ Next (needs you)
 
 ## For the user (nothing blocking)
 - Limited Edition SLPS-25742 image, if found: a second patch is possible later.
+
+## 2026-12-20 - clean-up after v1.0
+- Deleted (user's OK): work/asr/models (anime + kotoba speech models, 2.9 GB), captures/pcsx2/sstates (old save
+  states, 1.2 GB), all test screenshot folders in captures/ (1.3 GB). Freed ~5.4 GB.
+- Kept on purpose for a possible 1.1: work/disc, work/unpacked, work/build, work/audio etc. (rebuildable from the
+  .iso), the PCSX2 copy, out/ghidra. Speech models must be downloaded again if new voice checks are needed.
+- Keep: the original .iso, test_j.iso (= the patched release disc), work/release (the patch), script/ (incl.
+  OMG_script.xlsx), tools/, docs, screenshots/, the PCSX2 copy itself (captures/pcsx2 without sstates).
